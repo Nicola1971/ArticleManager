@@ -18,7 +18,6 @@ Compatible with **PHP 7.4 – 8.x**.
 - Header buttons: refresh, create resource and create weblink in each parent folder, images and files browser, module settings
 - Edit and create resources in the Evo modal window (optional)
 - Respects the manager permissions (`edit_document`, `new_document`, `delete_document`, `file_manager`)
-- EvoFLAT dark mode
 - Multilanguage (english, italian)
 
 ## Installation
