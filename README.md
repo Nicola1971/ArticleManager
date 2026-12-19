@@ -7,8 +7,6 @@ Compatible with **PHP 7.4 – 8.x**.
 
 **more info and instructions**: https://www.tattoocms.it/extras/modx-modules/article-manager-module.html
 
-![article manager](https://github.com/Nicola1971/ArticleManager/blob/master/screen.png)
-
 ## Features
 - Table of resources from one or more parent folders (DocLister)
 - Configurable columns: any resource field or TV, with custom headings
