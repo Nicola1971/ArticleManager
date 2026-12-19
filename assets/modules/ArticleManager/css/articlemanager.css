@@ -1,0 +1,61 @@
+/* ArticleManager 3.0 - styles on top of the Evo manager theme */
+#ArticleManager { position: relative; }
+
+/* navbar */
+.am-navbar { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; justify-content: flex-end; margin-bottom: 12px; }
+.am-navbar .btn { white-space: nowrap; }
+.am-navbar .btn .fa { margin-right: 2px; }
+
+/* dropdown */
+.am-dropdown { position: relative; display: inline-block; }
+.am-dropdown-menu { display: none; position: absolute; right: 0; top: 100%; z-index: 100; min-width: 220px; margin: 2px 0 0; padding: 5px 0; list-style: none; background: #fff; border: 1px solid rgba(0,0,0,.15); border-radius: 3px; box-shadow: 0 4px 12px rgba(0,0,0,.15); }
+.am-dropdown.open .am-dropdown-menu { display: block; }
+.am-dropdown-menu li a { display: block; padding: 6px 14px; color: #333; white-space: nowrap; text-decoration: none; }
+.am-dropdown-menu li a:hover { background: #f2f4f6; }
+
+/* DataTables toolbar */
+.am-dt-top { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; }
+.am-dt-top .dt-buttons { float: none; margin-right: auto; }
+.am-dt-top .dataTables_filter, .am-dt-top .dataTables_length { float: none; }
+.am-dt-top .dataTables_filter input, .am-dt-top .dataTables_length select { padding: 4px 6px; height: auto; }
+.am-dt-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; margin-top: 10px; }
+.am-dt-bottom .dataTables_info, .am-dt-bottom .dataTables_paginate { float: none; padding-top: 0; }
+div.dt-buttons > .dt-button { font-size: .85rem; padding: .35em .9em; margin-bottom: 0; }
+
+/* table */
+.am-table-wrap { overflow-x: auto; }
+table.am-table.dataTable { font-size: .9rem; border-collapse: collapse; }
+table.am-table.dataTable thead th { white-space: nowrap; }
+table.am-table.dataTable td { vertical-align: middle; }
+table.am-table td.am-id, table.am-table th.am-id { width: 1%; white-space: nowrap; color: #888; }
+table.am-table td.am-actions { width: 1%; white-space: nowrap; text-align: right; }
+table.am-table td.am-actions .btn { margin-left: 2px; }
+table.am-table td.am-image { width: 1%; }
+table.am-table .am-thumb { display: block; max-width: 140px; max-height: 80px; border-radius: 3px; border: 1px solid #ddd; }
+table.am-table a.am-title { font-weight: 600; }
+table.am-table .am-weblink { font-size: .8em; opacity: .7; }
+table.am-table tr.am-unpublished a.am-title { color: #b68282; font-style: italic; }
+table.am-table tr.am-deleted a.am-title { color: #a52a2a; text-decoration: line-through; }
+
+/* status badges */
+.am-badge { display: inline-block; padding: .2em .6em; font-size: .75rem; font-weight: 600; line-height: 1.2; border-radius: 10px; white-space: nowrap; }
+.am-badge-published { background: #dff0d8; color: #2e6b2e; }
+.am-badge-unpublished { background: #fcf3dc; color: #8a6d3b; }
+.am-badge-deleted { background: #f8dede; color: #a52a2a; }
+
+/* EvoFLAT dark mode */
+.darkness .am-dropdown-menu { background: #2f353d; border-color: #444; }
+.darkness .am-dropdown-menu li a { color: #ddd; }
+.darkness .am-dropdown-menu li a:hover { background: #3c434c; }
+.darkness table.am-table.dataTable tbody tr { background-color: #383f48; color: #ddd; }
+.darkness table.am-table.dataTable.display tbody tr.odd, .darkness table.am-table.dataTable.display tbody tr.odd > .sorting_1 { background-color: #272c33; }
+.darkness table.am-table.dataTable.display tbody tr.even > .sorting_1 { background-color: #383f48; }
+.darkness table.am-table.dataTable.display tbody tr:hover > * { box-shadow: inset 0 0 0 9999px rgba(255,255,255,.04); }
+.darkness table.am-table.dataTable thead th, .darkness table.am-table.dataTable tbody td { border-color: #444; }
+.darkness .dataTables_wrapper .dataTables_info, .darkness .dataTables_wrapper .dataTables_length, .darkness .dataTables_wrapper .dataTables_filter, .darkness .dataTables_wrapper .dataTables_paginate .paginate_button { color: #ddd !important; }
+.darkness .dataTables_wrapper input, .darkness .dataTables_wrapper select { background: #272c33; color: #ddd; border-color: #444; }
+.darkness div.dt-buttons > .dt-button { background: #3c434c; color: #ddd; border-color: #555; }
+.darkness table.am-table .am-thumb { border-color: #444; }
+.darkness .am-badge-published { background: #2c4a2c; color: #b9e2b9; }
+.darkness .am-badge-unpublished { background: #4a4128; color: #f0d999; }
+.darkness .am-badge-deleted { background: #4d2828; color: #f2b3b3; }
