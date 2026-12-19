@@ -5,7 +5,7 @@ Requires snippets: **DocLister** (phpthumb optional, for thumbnails).
 
 Compatible with **PHP 7.4 – 8.x**.
 
-**more info and instructions**: https://www.tattoocms.it/extras/modx-modules/article-manager-module.html
+**more info and instructions**: https://www.tattoocms.it/extras/modules/article-manager-module.html
 
 ## Features
 - Table of resources from one or more parent folders (DocLister)
