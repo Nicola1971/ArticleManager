@@ -5,5 +5,5 @@
   "category": "Manager",
   "description": "Manage Blog Posts and more: sortable and searchable table of resources based on DocLister, with CSV, Excel, PDF export",
   "author": "Nicola1971",
-  "image": "screen.png"
+  "image": "assets/modules/ArticleManager/thumb.webp"
 }
