@@ -71,37 +71,37 @@ Edit, Preview, Delete, New Resource, Create Resource, Create Link, Image, Image 
 - edit in the Evo modal window instead of a popup window
 - multilanguage (english, italian)
 
-### Beta 2.4.8
+### Beta 2.4.8 (2017)
 * restyle
 * added config button
 
-### Beta 2.4.7
+### Beta 2.4.7 (2016)
 * support for unpublished resource
 * various fixes
 
-### Beta 2.4.3
+### Beta 2.4.3 (2016)
 * added tvprefix parameter for Doclister (Thanks to AgelxNash)
 
-### Beta 2.4
+### Beta 2.4 (2016)
 * New Navbar with refresh module, create resources, create links, manage images, manage files
 
-### Beta 2.3
+### Beta 2.3 (2016)
 * Added Create Resource button
 
-### Beta 2.2
+### Beta 2.2  (2016)
 * Added export to CVS and export to PDF buttons
 
-### Beta 2.1.1
+### Beta 2.1.1 (2015)
 * New config parameter: **List Snippet**: Ditto, List (Clipper cms), DocLister
 
-### Beta 2.1
+### Beta 2.1 (2015)
 * Tv Image support
 * Disabled sorting for unsortable columns (buttons and images)
 * tooltips
 
-### Beta 2
+### Beta 2 (2015)
 * cleaned and rewritten code
 * template variables and table Headings in the module configuration tab
 
-### Beta 1
+### Beta 1 (2015)
 * first release
